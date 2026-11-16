@@ -142,21 +142,40 @@ Possible improvements include:
 * Improved terrain generation
 * Main menu and level selection
 
-## 📸 Screenshots
+## 📸 Gameplay Screenshots
 
-Add gameplay screenshots here.
+<table>
+  <tr>
+    <td width="50%">
+      <img src="Screenshots%20and%20videos/snow-boarder-1.png" width="100%" alt="Snow Boarder Gameplay 1">
+      <p align="center"><b>01 — Snowboarding Gameplay</b></p>
+    </td>
+    <td width="50%">
+      <img src="Screenshots%20and%20videos/snow-boarder-2.png" width="100%" alt="Snow Boarder Gameplay 2">
+      <p align="center"><b>02 — Player Movement</b></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="Screenshots%20and%20videos/snow-boarder-3.png" width="100%" alt="Snow Boarder Gameplay 3">
+      <p align="center"><b>03 — Rotation and Balance</b></p>
+    </td>
+    <td width="50%">
+      <img src="Screenshots%20and%20videos/snow-boarder-4.png" width="100%" alt="Snow Boarder Gameplay 4">
+      <p align="center"><b>04 — Finish Line</b></p>
+    </td>
+  </tr>
+</table>
 
-```text
-Coming soon
-```
 
-## 🎥 Gameplay
+## 🎥 Gameplay Video
 
-Add a gameplay video/GIF here.
+[▶ Watch Snow Boarder Gameplay](https://drive.google.com/drive/u/1/folders/1nmQBWraAIQY6-X6VhXbrXCCLfF8PNNYw)
 
-```text
-Coming soon
-```
+
+## 🎮 Play the Game
+
+[▶ Play Snow Boarder in Browser](https://harshil13.itch.io/snow-boarder)
 
 ## 👨‍💻 Author
 
